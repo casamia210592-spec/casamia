@@ -6,7 +6,7 @@ export function TituloPaso({ paso, detalle, children }: { paso: number; detalle?
       </div>
       <div className="flex flex-col gap-1.5">
         <span className="text-[13px] text-chocolate-suave">Paso {paso} de 4{detalle && ` · ${detalle}`}</span>
-        <h1 className="font-titulo text-3xl font-light tracking-wide">{children}</h1>
+        <h1 className="font-titulo text-3xl font-light">{children}</h1>
       </div>
     </>
   )

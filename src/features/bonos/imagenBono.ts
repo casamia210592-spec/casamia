@@ -1,3 +1,4 @@
+import logotipo from '../../assets/marca/logotipo.svg'
 import { textoSobre } from './reglas'
 
 export type DatosTarjeta = { titulo: string; mensaje: string; para: string; de: string; codigo: string; vence: string; color: string; negocio: string }
@@ -15,9 +16,27 @@ function partir(ctx: CanvasRenderingContext2D, texto: string, ancho: number): st
   return actual ? [...lineas, actual] : lineas
 }
 
+/** El logo es de un solo color y se adapta al fondo de la tarjeta. */
+async function logoEn(color: string, ancho: number): Promise<HTMLCanvasElement> {
+  const imagen = new Image()
+  imagen.src = logotipo
+  await imagen.decode()
+  const lienzo = document.createElement('canvas')
+  lienzo.width = ancho
+  lienzo.height = Math.round((ancho * 280) / 1604)
+  const ctx = lienzo.getContext('2d')
+  if (!ctx) throw new Error('Este navegador no puede crear la imagen.')
+  ctx.drawImage(imagen, 0, 0, lienzo.width, lienzo.height)
+  ctx.globalCompositeOperation = 'source-in'
+  ctx.fillStyle = color
+  ctx.fillRect(0, 0, lienzo.width, lienzo.height)
+  return lienzo
+}
+
 /** Dibuja la tarjeta del bono y la descarga en PNG para enviarla por WhatsApp. */
 export async function descargarTarjeta(d: DatosTarjeta): Promise<void> {
-  await Promise.all(['300 72px "Josefin Sans"', '300 30px Poppins', '500 30px Poppins'].map((f) => document.fonts.load(f)))
+  await Promise.all(['300 30px Sora', '500 30px Sora'].map((f) => document.fonts.load(f)))
+  const logo = await logoEn(textoSobre(d.color), 400)
   const lienzo = document.createElement('canvas')
   lienzo.width = 1200
   lienzo.height = 760
@@ -33,16 +52,17 @@ export async function descargarTarjeta(d: DatosTarjeta): Promise<void> {
     ctx.stroke()
   }
   ctx.fillStyle = textoSobre(d.color)
-  ctx.font = '300 34px "Josefin Sans"'
-  ctx.fillText(`${d.negocio.toLowerCase()} · bono de regalo`, 80, 120)
-  ctx.font = '300 92px "Josefin Sans"'
-  partir(ctx, d.titulo, 1000).slice(0, 2).forEach((l, i) => ctx.fillText(l, 80, 250 + i * 96))
-  ctx.font = '300 30px Poppins'
-  partir(ctx, d.mensaje, 860).slice(0, 4).forEach((l, i) => ctx.fillText(l, 80, 420 + i * 46))
+  ctx.drawImage(logo, 80, 76)
+  ctx.font = '300 28px Sora'
+  ctx.fillText('Bono de regalo', 80, 236)
+  ctx.font = '300 72px Sora'
+  partir(ctx, d.titulo, 1000).slice(0, 2).forEach((l, i) => ctx.fillText(l, 80, 320 + i * 82))
+  ctx.font = '300 30px Sora'
+  partir(ctx, d.mensaje, 860).slice(0, 3).forEach((l, i) => ctx.fillText(l, 80, 472 + i * 44))
   ctx.fillText(`Para ${d.para} · de ${d.de}`, 80, 650, 700)
-  ctx.font = '300 24px Poppins'
+  ctx.font = '300 24px Sora'
   ctx.fillText(`Vence el ${d.vence}`, 80, 695)
-  ctx.font = '500 34px Poppins'
+  ctx.font = '500 34px Sora'
   ctx.textAlign = 'right'
   ctx.fillText(d.codigo, 1120, 650)
 

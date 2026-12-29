@@ -24,7 +24,7 @@ export function ListaPaquetes() {
               return (
                 <section key={p.id} className="flex flex-col gap-3 rounded-2xl bg-white p-[18px] shadow-tarjeta md:p-6">
                   <div className="flex flex-wrap items-center justify-between gap-2">
-                    <h2 className="font-titulo text-[17px] tracking-wide">{p.nombre}</h2>
+                    <h2 className="font-titulo text-[17px]">{p.nombre}</h2>
                     <Etiqueta>{p.tipo === 'membresia' ? 'Membresía' : 'Paquete'}</Etiqueta>
                   </div>
                   <p className="text-sm text-chocolate-suave">{p.descripcion}</p>

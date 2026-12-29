@@ -34,7 +34,7 @@ export function FichaClienta({ id }: { id: string }) {
       <div className="flex items-start gap-4">
         <Avatar nombre={c.nombre} tamano="grande" tono={c.etiqueta === 'vip' ? 'fuerte' : 'claro'} />
         <div className="flex min-w-0 flex-col gap-2">
-          <h2 className="font-titulo text-2xl leading-tight tracking-wide">{c.nombre}</h2>
+          <h2 className="font-titulo text-2xl leading-tight">{c.nombre}</h2>
           <div className="flex flex-wrap items-center gap-1.5">
             <EtiquetaClienta codigo={c.etiqueta} />
             {c.nivel && <Etiqueta>Nivel {c.nivel}</Etiqueta>}

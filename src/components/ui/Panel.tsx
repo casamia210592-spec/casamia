@@ -29,7 +29,7 @@ export function Panel({ titulo, alCerrar, cabecera, pie, ancho, children }: Prop
       <div className="flex h-full flex-col">
         <header className="flex items-start gap-4 border-b border-linea p-4 md:px-7 md:py-5">
           <div className="min-w-0 flex-1 self-center">
-            {cabecera ?? <h2 className="font-titulo text-[21px] tracking-wide">{titulo}</h2>}
+            {cabecera ?? <h2 className="font-titulo text-[21px]">{titulo}</h2>}
           </div>
           <BotonIcono icono="cerrar" etiqueta="Cerrar" onClick={alCerrar} />
         </header>

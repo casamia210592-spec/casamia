@@ -18,7 +18,7 @@ export function ReservaConfirmada({ hecha, servicio, hora, nombre, negocio, alAg
   return (
     <div className="flex flex-col items-center gap-[18px] pt-6 text-center">
       <span className="flex size-24 items-center justify-center rounded-full bg-salvia text-white"><Icono nombre="listo" className="size-11" /></span>
-      <h1 className="font-titulo text-[32px] font-light tracking-wide">te esperamos, {nombre.toLowerCase()}</h1>
+      <h1 className="font-titulo text-[32px] font-light">te esperamos, {nombre.toLowerCase()}</h1>
       <Nota tono="salvia" className="w-full text-left">
         <Dato nombre="Servicio" fuerte>{servicio.nombre}</Dato>
         <Dato nombre="Cuándo" fuerte>{mayuscula(fechaLarga(diaDe(hora)))}, {horaDe(hora)}</Dato>

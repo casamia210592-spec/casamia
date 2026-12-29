@@ -1,8 +1,8 @@
 @import "tailwindcss";
 
 @theme {
-  --font-sans: "Poppins", ui-sans-serif, system-ui, sans-serif;
-  --font-titulo: "Josefin Sans", "Poppins", ui-sans-serif, sans-serif;
+  --font-sans: "Sora", ui-sans-serif, system-ui, sans-serif;
+  --font-titulo: var(--font-sans);
 
   /* Paleta de marca (brandbook) */
   --color-salvia: #7d8159; /* primario: botones, encabezados, acentos */

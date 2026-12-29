@@ -32,7 +32,7 @@ function Ficha({ cita }: { cita: DetalleCita }) {
         <div className="flex items-center gap-4">
           <Avatar nombre={cita.clienta.nombre} tamano="grande" tono={cita.clienta.etiqueta === 'vip' ? 'fuerte' : 'claro'} />
           <div className="flex min-w-0 flex-col gap-1.5">
-            <h2 className="font-titulo text-[21px] leading-tight tracking-wide">{cita.clienta.nombre}</h2>
+            <h2 className="font-titulo text-[21px] leading-tight">{cita.clienta.nombre}</h2>
             <div className="flex flex-wrap gap-1.5"><EtiquetaClienta codigo={cita.clienta.etiqueta} /><EstadoCita codigo={cita.estado} /></div>
           </div>
         </div>}

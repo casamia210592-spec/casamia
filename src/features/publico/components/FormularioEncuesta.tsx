@@ -12,7 +12,7 @@ export function FormularioEncuesta({ token, nombre, yaRespondida }: { token: str
   if (enviada) {
     return (
       <div className="flex flex-col items-start gap-4">
-        <h1 className="font-titulo text-3xl font-light tracking-wide">gracias, {nombre.toLowerCase()}</h1>
+        <h1 className="font-titulo text-3xl font-light">gracias, {nombre.toLowerCase()}</h1>
         <p>Leemos cada respuesta. Lo que nos cuentas cambia cómo te atendemos.</p>
         {enviada.resena && (
           <a href={enviada.resena} target="_blank" rel="noreferrer" className="inline-flex min-h-12 items-center rounded-2xl bg-salvia px-5 text-[15px] font-medium text-white hover:bg-chocolate">
@@ -25,7 +25,7 @@ export function FormularioEncuesta({ token, nombre, yaRespondida }: { token: str
   if (yaRespondida) return <p className="text-base">Ya recibimos tu respuesta. ¡Gracias, {nombre}!</p>
   return (
     <form className="flex flex-col gap-[22px]" onSubmit={(e) => { e.preventDefault(); if (nota) void ejecutar(token, nota, comentario) }}>
-      <h1 className="font-titulo text-3xl font-light tracking-wide">{nombre.toLowerCase()}, ¿cómo te fue?</h1>
+      <h1 className="font-titulo text-3xl font-light">{nombre.toLowerCase()}, ¿cómo te fue?</h1>
       <div role="group" aria-label="Calificación de 1 a 5" className="grid grid-cols-5 gap-2">
         {NOTAS.map((n) => (
           <button key={n} type="button" aria-pressed={nota === n} onClick={() => setNota(n)}

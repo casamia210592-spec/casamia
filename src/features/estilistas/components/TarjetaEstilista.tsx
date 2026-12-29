@@ -23,7 +23,7 @@ export function TarjetaEstilista({ estilista: e, desempeno: d, alEditar, alElimi
     <section className="flex flex-col items-center gap-3 rounded-2xl bg-white p-[18px] text-center text-sm shadow-tarjeta md:p-6">
       <Avatar nombre={e.nombre} tamano="grande" />
       <div className="flex flex-col gap-0.5">
-        <h2 className="font-titulo text-[17px] tracking-wide">{e.nombre}</h2>
+        <h2 className="font-titulo text-[17px]">{e.nombre}</h2>
         <span className="text-[13px] text-chocolate-suave">{celular(e.celular)}</span>
       </div>
       <span>{especialidad(e, servicios, categorias)}</span>
