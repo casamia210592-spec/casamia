@@ -1,0 +1,17 @@
+import type { DatosTarjeta } from '../imagenBono'
+
+export function TarjetaBono({ datos: d }: { datos: DatosTarjeta }) {
+  return (
+    <div className="relative flex min-h-[230px] shrink-0 flex-col gap-3.5 overflow-hidden rounded-[18px] p-[26px] text-white" style={{ backgroundColor: d.color }}>
+      <span aria-hidden="true" className="absolute -top-20 -right-16 size-[220px] rounded-full border border-white/35" />
+      <span aria-hidden="true" className="absolute right-10 -bottom-16 size-[120px] rounded-full border border-white/35" />
+      <span className="relative font-titulo text-[15px] font-light tracking-[.14em] lowercase">{d.negocio} · bono de regalo</span>
+      <span className="relative font-titulo text-[34px] leading-tight font-light md:text-[40px]">{d.titulo}</span>
+      <p className="relative max-w-[360px] text-sm">{d.mensaje}</p>
+      <div className="relative mt-auto flex flex-wrap items-center justify-between gap-2 text-[13px]">
+        <span>Para {d.para || '—'} · de {d.de || '—'}</span>
+        <span className="font-medium tracking-[.12em]">{d.codigo}</span>
+      </div>
+    </div>
+  )
+}

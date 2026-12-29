@@ -1,0 +1,11 @@
+import { Icono } from './Icono'
+
+export function Buscador({ valor, alCambiar, etiqueta }: { valor: string; alCambiar: (v: string) => void; etiqueta: string }) {
+  return (
+    <div className="relative w-full">
+      <span className="absolute top-3.5 left-3.5 text-gris"><Icono nombre="buscar" /></span>
+      <input type="search" value={valor} onChange={(e) => alCambiar(e.target.value)} aria-label={etiqueta} placeholder={etiqueta}
+        className="h-12 w-full rounded-xl border border-borde bg-white pr-3.5 pl-11 text-base font-light placeholder:text-gris/70 focus:outline-2 focus:outline-offset-1 focus:outline-oliva md:text-[15px]" />
+    </div>
+  )
+}
