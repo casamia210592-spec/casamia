@@ -8,7 +8,7 @@ export function ListaSimple<T>({ filas, clave, izquierda, derecha, vacio }: {
   derecha?: (f: T) => ReactNode
   vacio: string
 }) {
-  if (!filas.length) return <p className="text-sm text-gris">{vacio}</p>
+  if (!filas.length) return <p className="text-sm text-chocolate-suave">{vacio}</p>
   return (
     <ul className="flex flex-col gap-3">
       {filas.map((f) => (

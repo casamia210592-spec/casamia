@@ -26,15 +26,15 @@ export function RegistrarAtencion({ cita, atencion: a }: { cita: DetalleCita; at
       )}
       <Nota>
         {a.items.map((s) => <Dato key={s.id} nombre={s.nombre}>{dinero(s.precio)}</Dato>)}
-        {!a.items.length && <span className="text-[13px] text-gris">Selecciona al menos un servicio.</span>}
+        {!a.items.length && <span className="text-[13px] text-chocolate-suave">Selecciona al menos un servicio.</span>}
         {a.descuento > 0 && <Dato nombre={`Descuento de referida (${cita.descuento_pct}%)`}>{dinero(-a.descuento)}</Dato>}
         <Dato nombre="Total" total>{dinero(a.total)}</Dato>
-        {a.puntos > 0 && <span className="text-[13px] text-gris">Suma {plural(a.puntos, 'punto', 'puntos')} a su saldo</span>}
+        {a.puntos > 0 && <span className="text-[13px] text-chocolate-suave">Suma {plural(a.puntos, 'punto', 'puntos')} a su saldo</span>}
       </Nota>
       <Seccion titulo="Método de pago">
         <Pastillas etiqueta="Método de pago" valor={a.metodo} alElegir={a.setMetodo} opciones={metodos.map((m) => ({ valor: m.codigo, texto: m.nombre }))} />
         {a.metodo === 'bono' && <Campo etiqueta="Código del bono" placeholder="CM-…" value={a.codigoBono} alCambiar={a.setCodigoBono} autoCapitalize="characters" />}
-        {a.metodo === 'puntos' && <p className="text-[13px] text-gris">Se descuenta lo que diga el catálogo de canje. Tiene {plural(cita.clienta.puntos, 'punto', 'puntos')}.</p>}
+        {a.metodo === 'puntos' && <p className="text-[13px] text-chocolate-suave">Se descuenta lo que diga el catálogo de canje. Tiene {plural(cita.clienta.puntos, 'punto', 'puntos')}.</p>}
       </Seccion>
       <AreaTexto etiqueta="Notas de la atención" placeholder="Ej. tono del esmalte, forma, productos usados" value={a.nota} alCambiar={a.setNota} maxLength={500} />
     </>

@@ -24,16 +24,16 @@ export function TarjetaEstilista({ estilista: e, desempeno: d, alEditar, alElimi
       <Avatar nombre={e.nombre} tamano="grande" />
       <div className="flex flex-col gap-0.5">
         <h2 className="font-titulo text-[17px] tracking-wide">{e.nombre}</h2>
-        <span className="text-[13px] text-gris">{celular(e.celular)}</span>
+        <span className="text-[13px] text-chocolate-suave">{celular(e.celular)}</span>
       </div>
       <span>{especialidad(e, servicios, categorias)}</span>
-      <span className="text-[13px] text-gris">{textoHorario(e.dias, e.entra_min, e.sale_min)}</span>
+      <span className="text-[13px] text-chocolate-suave">{textoHorario(e.dias, e.entra_min, e.sale_min)}</span>
       <Etiqueta>Comisión {e.comision_pct}%</Etiqueta>
-      <div className="mt-auto grid w-full grid-cols-3 gap-1 border-t border-lino pt-3.5">
+      <div className="mt-auto grid w-full grid-cols-3 gap-1 border-t border-linea pt-3.5">
         {cifras.map((c) => (
           <div key={c.texto} className="flex min-w-0 flex-col">
             <span className="font-titulo text-lg">{c.valor}</span>
-            <span className="text-[13px] text-gris">{c.texto}</span>
+            <span className="text-[13px] text-chocolate-suave">{c.texto}</span>
           </div>
         ))}
       </div>

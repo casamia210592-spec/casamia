@@ -26,28 +26,28 @@ export function FichaFidelidad({ clienta: c }: { clienta: Clienta }) {
   return (
     <>
       <Rejilla tipo="dos">
-        <Nota tono="oliva" className="gap-1!">
-          <span className="text-[13px] text-oliva-oscuro">Saldo de puntos</span>
+        <Nota tono="salvia" className="gap-1!">
+          <span className="text-[13px] text-salvia-oscuro">Saldo de puntos</span>
           <span className="font-titulo text-[32px] leading-none font-light">{numero(c.puntos)}</span>
         </Nota>
         <Nota>
-          <span className="text-[13px] text-gris">Nivel {c.nivel}</span>
+          <span className="text-[13px] text-chocolate-suave">Nivel {c.nivel}</span>
           <Barra porcentaje={nivel.porcentaje} />
-          <span className="text-[13px] text-gris">{nivel.siguiente ? `Le faltan ${dinero(nivel.falta)} para ${nivel.siguiente}` : 'Nivel máximo del año'}</span>
+          <span className="text-[13px] text-chocolate-suave">{nivel.siguiente ? `Le faltan ${dinero(nivel.falta)} para ${nivel.siguiente}` : 'Nivel máximo del año'}</span>
         </Nota>
       </Rejilla>
       {!esEstilista && <Seccion titulo="Canjear puntos"><CanjearPuntos clientaId={c.id} saldo={c.puntos} /></Seccion>}
       <Seccion titulo="Bonos activos">
         <ListaSimple filas={bonos} clave={(b) => b.id} vacio="Sin bonos activos."
           izquierda={(b) => <span><strong className="font-medium">{b.codigo}</strong> · {b.servicio ?? dinero(b.valor)}</span>}
-          derecha={(b) => <span className="text-[13px] text-gris">vence {fechaCorta(b.vence)}</span>} />
+          derecha={(b) => <span className="text-[13px] text-chocolate-suave">vence {fechaCorta(b.vence)}</span>} />
       </Seccion>
       <Seccion titulo="Código de referido">
         <div className="flex items-center justify-between">
           <span className="font-titulo text-[26px] font-light tracking-widest">{c.codigo_referido}</span>
           <Boton variante="secundario" chico onClick={copiar}>Copiar</Boton>
         </div>
-        <span className="text-[13px] text-gris">Ha traído {plural(c.referidas, 'clienta nueva', 'clientas nuevas')}.</span>
+        <span className="text-[13px] text-chocolate-suave">Ha traído {plural(c.referidas, 'clienta nueva', 'clientas nuevas')}.</span>
       </Seccion>
     </>
   )

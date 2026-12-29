@@ -28,9 +28,9 @@ export function CierreCaja({ base, totales: t, alCerrar }: { base: number; total
       <Campo etiqueta="Efectivo contado" inputMode="numeric" placeholder="Cuenta billetes y monedas" value={texto} alCambiar={setTexto} />
       <Nota tono={c.tono}>
         <Dato nombre="Diferencia" fuerte>{c.diferencia === null ? '—' : dinero(c.diferencia)}</Dato>
-        <span className="text-[13px] text-gris">{c.texto}</span>
+        <span className="text-[13px] text-chocolate-suave">{c.texto}</span>
       </Nota>
-      <Nota><span className="text-[13px] text-gris">Lo que no es efectivo se revisa contra el extracto: {dinero(t.digital)}.</span></Nota>
+      <Nota><span className="text-[13px] text-chocolate-suave">Lo que no es efectivo se revisa contra el extracto: {dinero(t.digital)}.</span></Nota>
     </Panel>
   )
 }

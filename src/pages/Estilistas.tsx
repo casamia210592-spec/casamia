@@ -28,7 +28,7 @@ export default function Estilistas() {
               alEditar={() => setEditar(e)} alEliminar={() => setEliminar(e)} />
           ))}
         </Rejilla>
-      ) : <p className="rounded-2xl bg-white p-8 text-center text-sm text-gris shadow-tarjeta">Crea la primera estilista para poder agendar citas.</p>}
+      ) : <p className="rounded-2xl bg-white p-8 text-center text-sm text-chocolate-suave shadow-tarjeta">Crea la primera estilista para poder agendar citas.</p>}
       <Liquidacion />
       {editar && <FormularioEstilista inicial={editar === 'nueva' ? undefined : editar} alCerrar={() => setEditar(null)} />}
       {eliminar && <EliminarEstilista estilista={eliminar} alCerrar={() => setEliminar(null)} />}

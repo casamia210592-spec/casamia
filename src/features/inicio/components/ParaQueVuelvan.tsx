@@ -20,8 +20,8 @@ export function ParaQueVuelvan() {
   const { ejecutar, ocupado } = useEscribir()
   const riesgo = conteos?.riesgo ?? 0
   return (
-    <Tarjeta titulo="Para que vuelvan">
-      <Nota tono="oliva">
+    <Tarjeta titulo="Tenlas presentes">
+      <Nota tono="salvia">
         <h3 className="font-medium">Cumpleaños esta semana</h3>
         <ListaSimple filas={cumplen} clave={(c) => c.id} vacio="Nadie cumple años esta semana."
           izquierda={(c) => <Persona nombre={c.nombre} detalle={`Cumple ${cuandoCumple(c.cumple_en_dias)}`} chico tono="blanco" />}
@@ -30,14 +30,14 @@ export function ParaQueVuelvan() {
       <Nota>
         <h3 className="font-medium">Les toca retoque</h3>
         <ListaSimple filas={retoques.slice(0, 5)} clave={(r) => r.clienta_id} vacio="Nadie tiene el retoque pendiente."
-          izquierda={(r) => <><span className="font-medium">{r.nombre}</span><br /><span className="text-[13px] text-gris">{r.servicio} · hace {r.dias} días</span></>}
+          izquierda={(r) => <><span className="font-medium">{r.nombre}</span><br /><span className="text-[13px] text-chocolate-suave">{r.servicio} · hace {r.dias} días</span></>}
           derecha={(r) => <Boton chico variante="secundario" disabled={ocupado} onClick={() => ejecutar(r.clienta_id, 'retoque')}>Escribir</Boton>} />
       </Nota>
       <Nota tono="alerta">
         <h3 className="font-medium">En riesgo de no volver</h3>
         <span className="text-[13px] text-alerta">{riesgo === 1 ? '1 clienta lleva' : `${plural(riesgo, '', 'clientas')} llevan`} más de {negocio.dias_riesgo} días sin venir.</span>
         {riesgo > 0 && puede('reportes') && (
-          <Link to="/reportes" className="inline-flex min-h-11 items-center justify-center rounded-xl border border-oliva-borde bg-white px-4 text-center font-medium text-oliva-oscuro hover:bg-oliva-claro">Ver y enviar beneficio</Link>
+          <Link to="/reportes" className="inline-flex min-h-11 items-center justify-center rounded-xl border border-salvia-borde bg-white px-4 text-center font-medium text-salvia-oscuro hover:bg-salvia-claro">Ver y enviar beneficio</Link>
         )}
       </Nota>
     </Tarjeta>

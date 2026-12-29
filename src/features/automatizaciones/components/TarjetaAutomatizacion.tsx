@@ -19,7 +19,7 @@ export function TarjetaAutomatizacion({ automatizacion: a }: { automatizacion: A
       <div className="flex items-start justify-between gap-3">
         <div className="flex flex-col gap-1">
           <h2 className="font-titulo text-[17px] tracking-wide">{a.nombre}</h2>
-          <p className="text-[13px] text-gris">{a.descripcion}</p>
+          <p className="text-[13px] text-chocolate-suave">{a.descripcion}</p>
         </div>
         <Interruptor etiqueta={`${a.nombre}: activar o desactivar`} activo={a.activa} disabled={ocupado} alCambiar={() => ejecutar(a.id, { activa: !a.activa })} />
       </div>

@@ -18,7 +18,7 @@ export function PasoServicio({ reserva: r }: { reserva: Reserva }) {
                 derecha={<span className="font-medium">{dinero(s.precio)}</span>} />
             ))}
           </div>
-        ) : <p className="rounded-2xl bg-white p-6 text-center text-sm text-gris">Por ahora no hay servicios para reservar por aquí. Escríbenos y te ayudamos.</p>}
+        ) : <p className="rounded-2xl bg-white p-6 text-center text-sm text-chocolate-suave">Por ahora no hay servicios para reservar por aquí. Escríbenos y te ayudamos.</p>}
       </Estado>
       <Boton disabled={!r.svc} onClick={r.seguir}>Continuar</Boton>
     </>

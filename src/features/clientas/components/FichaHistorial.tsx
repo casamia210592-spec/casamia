@@ -15,12 +15,12 @@ export function FichaHistorial({ id }: { id: string }) {
               <Nota className="gap-1!">
                 <div className="flex justify-between gap-3 font-medium"><span>{fechaCorta(diaDe(v.created_at))}</span><span>{dinero(v.total)}</span></div>
                 <span>{v.venta_items.map((i) => i.descripcion).join(' + ')}{v.estilista && ` · con ${primerNombre(v.estilista.nombre)}`}</span>
-                {v.nota && <span className="text-[13px] text-gris">{v.nota}</span>}
+                {v.nota && <span className="text-[13px] text-chocolate-suave">{v.nota}</span>}
               </Nota>
             </li>
           ))}
         </ul>
-      ) : <p className="text-sm text-gris">Aún no tiene visitas ni compras.</p>}
+      ) : <p className="text-sm text-chocolate-suave">Aún no tiene visitas ni compras.</p>}
     </Estado>
   )
 }

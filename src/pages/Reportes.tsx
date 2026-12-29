@@ -14,7 +14,7 @@ export default function Reportes() {
   const [periodo, setPeriodo] = useState<Periodo>('semana')
   return (
     <>
-      <Encabezado titulo="Reportes" detalle="Cómo va el negocio y quién está dejando de venir.">
+      <Encabezado titulo="Reportes" detalle="Cómo va la sala y a quién hace falta tener presente.">
         <Segmentos etiqueta="Periodo" valor={periodo} alElegir={setPeriodo}
           opciones={[{ valor: 'dia', texto: 'Día' }, { valor: 'semana', texto: 'Semana' }, { valor: 'mes', texto: 'Mes' }]} />
       </Encabezado>

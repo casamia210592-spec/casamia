@@ -14,13 +14,13 @@ export function Persona({ nombre, detalle, alAbrir, chico, tono }: {
       <Avatar nombre={nombre} tamano={chico ? 'chico' : 'medio'} tono={tono} />
       <div className="flex min-w-0 flex-col items-start gap-0.5">
         {alAbrir ? (
-          <button type="button" onClick={alAbrir} className="-my-3 py-3 text-left text-[14.5px] font-medium hover:text-oliva-oscuro hover:underline">
+          <button type="button" onClick={alAbrir} className="-my-3 py-3 text-left text-[14.5px] font-medium hover:text-salvia-oscuro hover:underline">
             {nombre}
           </button>
         ) : (
           <span className="text-[14.5px] font-medium">{nombre}</span>
         )}
-        {detalle && <span className="text-[13px] text-gris">{detalle}</span>}
+        {detalle && <span className="text-[13px] text-chocolate-suave">{detalle}</span>}
       </div>
     </div>
   )

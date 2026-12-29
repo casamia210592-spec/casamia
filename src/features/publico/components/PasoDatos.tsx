@@ -31,7 +31,7 @@ export function PasoDatos({ reserva: r, servicio, hora, negocio, alNombrar }: {
   return (
     <form className="flex flex-col gap-[22px]" onSubmit={(e) => { e.preventDefault(); if (listo) enviar() }}>
       <TituloPaso paso={4}>tus datos</TituloPaso>
-      <Nota tono="oliva" className="gap-1">
+      <Nota tono="salvia" className="gap-1">
         <span className="font-medium">{servicio.nombre} · {dinero(servicio.precio)}</span>
         <span>{mayuscula(fechaLarga(diaDe(hora)))}, {horaDe(hora)}{r.est ? ` con ${primerNombre(r.est.nombre)}` : ''}</span>
       </Nota>

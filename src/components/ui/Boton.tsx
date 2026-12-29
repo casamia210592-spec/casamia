@@ -2,9 +2,9 @@ import type { ButtonHTMLAttributes } from 'react'
 import { Icono, type NombreIcono } from './Icono'
 
 const VARIANTES = {
-  primario: 'bg-oliva text-white hover:bg-oliva-oscuro disabled:bg-oliva-apagado',
-  secundario: 'border border-oliva-borde bg-white text-oliva-oscuro hover:bg-oliva-claro disabled:opacity-60',
-  suave: 'text-oliva-oscuro hover:bg-oliva-claro disabled:opacity-60',
+  primario: 'bg-salvia text-white hover:bg-chocolate disabled:bg-salvia-apagado',
+  secundario: 'border border-salvia-borde bg-white text-salvia-oscuro hover:bg-salvia-claro disabled:opacity-60',
+  suave: 'text-salvia-oscuro hover:bg-salvia-claro disabled:opacity-60',
   peligro: 'bg-peligro-medio text-white hover:bg-peligro disabled:opacity-50',
   peligroSuave: 'text-peligro hover:bg-peligro-claro disabled:opacity-60',
 }

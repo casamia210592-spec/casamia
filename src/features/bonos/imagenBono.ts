@@ -1,3 +1,5 @@
+import { textoSobre } from './reglas'
+
 export type DatosTarjeta = { titulo: string; mensaje: string; para: string; de: string; codigo: string; vence: string; color: string; negocio: string }
 
 function partir(ctx: CanvasRenderingContext2D, texto: string, ancho: number): string[] {
@@ -23,14 +25,14 @@ export async function descargarTarjeta(d: DatosTarjeta): Promise<void> {
   if (!ctx) throw new Error('Este navegador no puede crear la imagen.')
   ctx.fillStyle = d.color
   ctx.fillRect(0, 0, 1200, 760)
-  ctx.strokeStyle = 'rgba(255,255,255,.35)'
+  ctx.strokeStyle = `${textoSobre(d.color)}59`
   ctx.lineWidth = 2
   for (const [x, y, r] of [[1080, 80, 260], [960, 740, 150]]) {
     ctx.beginPath()
     ctx.arc(x, y, r, 0, Math.PI * 2)
     ctx.stroke()
   }
-  ctx.fillStyle = '#fff'
+  ctx.fillStyle = textoSobre(d.color)
   ctx.font = '300 34px "Josefin Sans"'
   ctx.fillText(`${d.negocio.toLowerCase()} · bono de regalo`, 80, 120)
   ctx.font = '300 92px "Josefin Sans"'

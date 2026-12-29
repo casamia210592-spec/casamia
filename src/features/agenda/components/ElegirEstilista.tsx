@@ -17,15 +17,15 @@ function ConFavorita(props: Props & { clienta: string }) {
 function Lista({ servicio, valor, alElegir, favorita, detalle }: Props & { favorita?: string | null; detalle?: string }) {
   const { estilistas, servicios, categorias } = useCatalogos()
   const opciones = estilistas.filter((e) => e.servicioIds.includes(servicio)).sort((a, b) => Number(b.id === favorita) - Number(a.id === favorita))
-  if (!opciones.length) return <p className="text-sm text-gris">Ninguna estilista tiene asignado ese servicio.</p>
+  if (!opciones.length) return <p className="text-sm text-chocolate-suave">Ninguna estilista tiene asignado ese servicio.</p>
   return (
     <div role="group" aria-label="Estilista" className="flex flex-col gap-2">
       {opciones.map((e) => (
         <button key={e.id} type="button" aria-pressed={valor === e.id} onClick={() => alElegir(e.id)}
           className={`flex min-h-[52px] items-center justify-between gap-3 rounded-[14px] border px-4 text-left text-sm ${
-            valor === e.id ? 'border-oliva bg-oliva text-white' : 'border-oliva-borde bg-white hover:bg-crema'}`}>
+            valor === e.id ? 'border-salvia bg-salvia text-white' : 'border-salvia-borde bg-white hover:bg-lino'}`}>
           <span className="font-medium">{e.nombre}</span>
-          <span className={`text-right text-[13px] ${valor === e.id ? '' : 'text-gris'}`}>{e.id === favorita ? detalle : especialidad(e, servicios, categorias)}</span>
+          <span className={`text-right text-[13px] ${valor === e.id ? '' : 'text-chocolate-suave'}`}>{e.id === favorita ? detalle : especialidad(e, servicios, categorias)}</span>
         </button>
       ))}
     </div>

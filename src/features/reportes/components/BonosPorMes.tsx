@@ -19,19 +19,19 @@ export function BonosPorMes() {
           const maximo = Math.max(1, ...meses.flatMap((m) => [m.vendidos, m.redimidos]))
           return (
             <>
-              <ul className="flex h-44 items-end gap-3 text-[13px] text-gris">
+              <ul className="flex h-44 items-end gap-3 text-[13px] text-chocolate-suave">
                 {meses.map((m) => (
                   <li key={m.etiqueta} className="flex h-full flex-1 flex-col items-center gap-2">
                     <span className="flex min-h-0 flex-1 items-end gap-1">
-                      <Columna valor={m.vendidos} maximo={maximo} color="bg-oliva" /><Columna valor={m.redimidos} maximo={maximo} color="bg-oliva-borde" />
+                      <Columna valor={m.vendidos} maximo={maximo} color="bg-salvia" /><Columna valor={m.redimidos} maximo={maximo} color="bg-salvia-borde" />
                     </span>
                     {m.etiqueta}
                   </li>
                 ))}
               </ul>
-              <div className="flex gap-5 text-[13px] text-gris">
-                <span className="flex items-center gap-2"><span className="size-2.5 rounded-full bg-oliva" />Vendidos</span>
-                <span className="flex items-center gap-2"><span className="size-2.5 rounded-full bg-oliva-borde" />Redimidos</span>
+              <div className="flex gap-5 text-[13px] text-chocolate-suave">
+                <span className="flex items-center gap-2"><span className="size-2.5 rounded-full bg-salvia" />Vendidos</span>
+                <span className="flex items-center gap-2"><span className="size-2.5 rounded-full bg-salvia-borde" />Redimidos</span>
               </div>
             </>
           )

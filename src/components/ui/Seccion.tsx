@@ -4,7 +4,7 @@ import type { ReactNode } from 'react'
 export function Seccion({ titulo, children }: { titulo: string; children: ReactNode }) {
   return (
     <section className="flex flex-col gap-3">
-      <h3 className="text-[12.5px] font-medium tracking-wider text-gris uppercase">{titulo}</h3>
+      <h3 className="text-[12.5px] font-medium tracking-wider text-chocolate-suave uppercase">{titulo}</h3>
       {children}
     </section>
   )

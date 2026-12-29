@@ -28,12 +28,12 @@ export function FichaPerfil({ clienta: c }: { clienta: Clienta }) {
         <Rejilla tipo="dos">
           {personal.map(([nombre, valor]) => (
             <Nota key={nombre} tono={nombre.startsWith('Alergias') && tieneAlergia(valor) ? 'peligro' : 'normal'} className="gap-1!">
-              <span className="text-[13px] text-gris">{nombre}</span>
+              <span className="text-[13px] text-chocolate-suave">{nombre}</span>
               <span>{valor ?? 'Por preguntar'}</span>
             </Nota>
           ))}
           <Nota tono="exito" className="gap-1!">
-            <span className="text-[13px] text-gris">Datos personales</span>
+            <span className="text-[13px] text-chocolate-suave">Datos personales</span>
             <span>Autorizó tratamiento el {fechaCorta(diaDe(c.acepta_datos_en))} · Ley 1581 de 2012</span>
           </Nota>
         </Rejilla>

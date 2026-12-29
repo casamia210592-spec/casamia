@@ -41,8 +41,8 @@ export function NuevaCita({ clientaId }: { clientaId?: string }) {
         {servicios.length ? (
           <Pastillas etiqueta="Servicio" opciones={servicios.map((s) => ({ valor: s.id, texto: s.nombre }))} valor={servicioId}
             alElegir={(id) => { setServicioId(id); setEstilista(null); setHora(null) }} />
-        ) : <p className="text-sm text-gris">Aún no hay servicios. Créalos en el módulo Servicios.</p>}
-        {servicio && <p className="text-[13px] text-gris">Duración: <strong className="font-medium">{servicio.duracion_min} min</strong> · {dinero(servicio.precio)}</p>}
+        ) : <p className="text-sm text-chocolate-suave">Aún no hay servicios. Créalos en el módulo Servicios.</p>}
+        {servicio && <p className="text-[13px] text-chocolate-suave">Duración: <strong className="font-medium">{servicio.duracion_min} min</strong> · {dinero(servicio.precio)}</p>}
       </Seccion>
       {servicioId && (
         <Seccion titulo="Estilista">

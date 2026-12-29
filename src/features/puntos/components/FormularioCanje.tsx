@@ -26,7 +26,7 @@ export function FormularioCanje({ inicial, alCerrar }: { inicial?: Canje; alCerr
         alCambiar={(id) => { setServicio(id); const s = servicios.find((x) => x.id === id); if (s) setNombre(s.nombre) }} />
       <Campo etiqueta="Nombre" value={nombre} alCambiar={setNombre} maxLength={80} />
       <Campo etiqueta="Puntos que cuesta" inputMode="numeric" value={puntos} alCambiar={setPuntos} />
-      <p className="text-[13px] text-gris">Si eliges un servicio, también se puede pagar con puntos al registrar la atención.</p>
+      <p className="text-[13px] text-chocolate-suave">Si eliges un servicio, también se puede pagar con puntos al registrar la atención.</p>
     </Panel>
   )
 }

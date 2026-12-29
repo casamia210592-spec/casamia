@@ -23,8 +23,8 @@ export function TablaMovimientos({ movimientos }: { movimientos: MovimientoCaja[
       ]}
       tarjeta={(m) => (
         <>
-          <Dato nombre={<span className="font-medium text-tinta">{m.concepto}</span>} fuerte><span className="whitespace-nowrap">{valor(m)}</span></Dato>
-          <div className="flex items-center justify-between gap-2 text-gris"><span>{horaDe(m.created_at)} · {metodo(m)}</span>{tipo(m)}</div>
+          <Dato nombre={<span className="font-medium text-chocolate">{m.concepto}</span>} fuerte><span className="whitespace-nowrap">{valor(m)}</span></Dato>
+          <div className="flex items-center justify-between gap-2 text-chocolate-suave"><span>{horaDe(m.created_at)} · {metodo(m)}</span>{tipo(m)}</div>
         </>
       )} />
   )

@@ -7,7 +7,7 @@ import type { Bono } from '../types'
 
 export function TablaBonos({ bonos, alVer }: { bonos: Bono[]; alVer: (b: Bono) => void }) {
   const codigo = (b: Bono) => (
-    <button type="button" onClick={() => alVer(b)} className="min-h-11 font-medium underline decoration-oliva-medio underline-offset-4 hover:text-oliva-oscuro">{b.codigo}</button>
+    <button type="button" onClick={() => alVer(b)} className="min-h-11 font-medium underline decoration-salvia-medio underline-offset-4 hover:text-salvia-oscuro">{b.codigo}</button>
   )
   const estado = (b: Bono) => <Etiqueta tono={ESTADOS_BONO[b.estado].tono}>{ESTADOS_BONO[b.estado].texto}</Etiqueta>
   return (

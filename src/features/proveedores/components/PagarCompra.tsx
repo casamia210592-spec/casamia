@@ -27,7 +27,7 @@ export function PagarCompra({ compra, alCerrar }: { compra: Compra; alCerrar: ()
         <Dato nombre="Valor" total>{dinero(compra.valor)}</Dato>
       </Nota>
       <Seccion titulo="Método de pago"><Pastillas etiqueta="Método de pago" valor={metodo} alElegir={setMetodo} opciones={metodos.map((m) => ({ valor: m.codigo, texto: m.nombre }))} /></Seccion>
-      <p className="text-[13px] text-gris">Si la caja está abierta, el pago queda registrado como egreso.</p>
+      <p className="text-[13px] text-chocolate-suave">Si la caja está abierta, el pago queda registrado como egreso.</p>
     </Panel>
   )
 }

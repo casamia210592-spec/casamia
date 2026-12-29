@@ -8,6 +8,6 @@ export type MovimientoPuntos = { id: string; created_at: string; tipo: TipoMovim
 
 export const TIPOS: Record<TipoMovimiento, { texto: string; tono: Tono }> = {
   ganados: { texto: 'Ganados', tono: 'exito' },
-  canjeados: { texto: 'Canjeados', tono: 'oliva' },
+  canjeados: { texto: 'Canjeados', tono: 'salvia' },
   vencidos: { texto: 'Vencidos', tono: 'peligro' },
 }

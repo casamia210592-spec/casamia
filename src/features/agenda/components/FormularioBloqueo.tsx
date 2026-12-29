@@ -58,7 +58,7 @@ export function FormularioBloqueo({ dia, alCerrar }: { dia: string; alCerrar: ()
           </Rejilla>
         )}
       </Seccion>
-      <Nota><span className="text-[13px] text-gris">Mientras dure el bloqueo, la agenda pública no ofrece esas horas.</span></Nota>
+      <Nota><span className="text-[13px] text-chocolate-suave">Mientras dure el bloqueo, la agenda pública no ofrece esas horas.</span></Nota>
     </Panel>
   )
 }

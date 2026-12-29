@@ -27,13 +27,13 @@ export function ListaPaquetes() {
                     <h2 className="font-titulo text-[17px] tracking-wide">{p.nombre}</h2>
                     <Etiqueta>{p.tipo === 'membresia' ? 'Membresía' : 'Paquete'}</Etiqueta>
                   </div>
-                  <p className="text-sm text-gris">{p.descripcion}</p>
+                  <p className="text-sm text-chocolate-suave">{p.descripcion}</p>
                   <div className="flex flex-wrap items-center justify-between gap-2">
                     <span className="font-titulo text-[28px] font-light">{dinero(p.precio)}</span>
-                    {ahorro > 0 && <span className="text-[13px] text-gris">Ahorra {dinero(ahorro)}</span>}
+                    {ahorro > 0 && <span className="text-[13px] text-chocolate-suave">Ahorra {dinero(ahorro)}</span>}
                   </div>
                   <div className="mt-auto flex flex-wrap items-center gap-2">
-                    <span className="flex-1 text-[13px] text-gris">{p.activos} activos · {p.vendidosMes} vendidos este mes</span>
+                    <span className="flex-1 text-[13px] text-chocolate-suave">{p.activos} activos · {p.vendidosMes} vendidos este mes</span>
                     <Boton chico variante="suave" onClick={() => setEditar(p)}>Editar</Boton>
                     <Boton chico onClick={() => setVender(p)}>Vender</Boton>
                   </div>
@@ -41,7 +41,7 @@ export function ListaPaquetes() {
               )
             })}
           </Rejilla>
-        ) : <p className="rounded-2xl bg-white p-8 text-center text-sm text-gris shadow-tarjeta">Aún no hay paquetes ni membresías.</p>}
+        ) : <p className="rounded-2xl bg-white p-8 text-center text-sm text-chocolate-suave shadow-tarjeta">Aún no hay paquetes ni membresías.</p>}
       </Estado>
       {editar && <FormularioPaquete inicial={editar === 'nuevo' ? undefined : editar} alCerrar={() => setEditar(null)} />}
       {vender && <VenderPaquete paquete={vender} alCerrar={() => setVender(null)} />}

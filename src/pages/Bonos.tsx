@@ -25,7 +25,7 @@ export default function Bonos() {
 
   return (
     <>
-      <Encabezado titulo="Bonos de regalo" detalle="Regalos que traen clientas nuevas.">
+      <Encabezado titulo="Bonos de regalo" detalle="Una forma de tener presente a alguien.">
         <Boton icono="mas" disabled={!base} onClick={() => setCrear(base)}>Crear bono</Boton>
       </Encabezado>
       <ResumenBonos />

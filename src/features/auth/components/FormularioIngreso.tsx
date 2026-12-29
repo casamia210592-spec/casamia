@@ -21,11 +21,11 @@ export function FormularioIngreso() {
       <Campo etiqueta="Contraseña" type="password" autoComplete="current-password" required value={clave} alCambiar={setClave} />
       <div className="flex flex-wrap items-center justify-between gap-x-4">
         <Casilla marcada={recordar} alCambiar={setRecordar}>Recordarme en este equipo</Casilla>
-        <Link to="/recuperar" className="inline-flex min-h-11 items-center text-sm text-oliva-oscuro underline">¿Olvidaste tu contraseña?</Link>
+        <Link to="/recuperar" className="inline-flex min-h-11 items-center text-sm text-salvia-oscuro underline">¿Olvidaste tu contraseña?</Link>
       </div>
       <MensajeError texto={error || (cargando ? '' : errorSesion)} />
       <Boton type="submit" disabled={ocupado || cargando}>{ocupado ? 'Ingresando…' : 'Ingresar'}</Boton>
-      <p className="text-center text-[13px] text-gris">Tus datos y los de tus clientas se tratan según la Ley 1581 de 2012.</p>
+      <p className="text-center text-[13px] text-chocolate-suave">Tus datos y los de tus clientas se tratan según la Ley 1581 de 2012.</p>
     </form>
   )
 }

@@ -38,8 +38,8 @@ export function ListaCompras() {
               ]}
               tarjeta={(c) => (
                 <>
-                  <Dato nombre={<span className="font-medium text-tinta">{c.proveedor.nombre}</span>} fuerte>{dinero(c.valor)}</Dato>
-                  <div className="flex items-center justify-between gap-2 text-gris"><span>{c.factura} · {fechaCorta(c.fecha)}</span>{estado(c)}</div>
+                  <Dato nombre={<span className="font-medium text-chocolate">{c.proveedor.nombre}</span>} fuerte>{dinero(c.valor)}</Dato>
+                  <div className="flex items-center justify-between gap-2 text-chocolate-suave"><span>{c.factura} · {fechaCorta(c.fecha)}</span>{estado(c)}</div>
                   {accion(c)}
                 </>
               )} />

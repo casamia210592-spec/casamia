@@ -1,8 +1,8 @@
 import type { ReactNode } from 'react'
 
 const TONOS = {
-  normal: 'bg-crema',
-  oliva: 'bg-oliva-claro',
+  normal: 'bg-lino',
+  salvia: 'bg-salvia-claro',
   alerta: 'bg-alerta-claro/70',
   peligro: 'bg-peligro-claro/80',
   exito: 'bg-exito-claro',

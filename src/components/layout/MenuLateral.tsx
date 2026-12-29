@@ -13,18 +13,18 @@ export function MenuLateral() {
   const { modulos } = useSesion()
   const { negocio } = useCatalogos()
   return (
-    <aside className="sticky top-0 hidden h-dvh w-[88px] shrink-0 flex-col items-center gap-0.5 overflow-y-auto border-r border-lino bg-white px-3 py-5 md:flex lg:w-[248px] lg:items-stretch lg:px-4 lg:py-5">
+    <aside className="sticky top-0 hidden h-dvh w-[88px] shrink-0 flex-col items-center gap-0.5 overflow-y-auto border-r border-linea bg-white px-3 py-5 md:flex lg:w-[248px] lg:items-stretch lg:px-4 lg:py-5">
       <img src={logo} alt={negocio.nombre} className="mb-5 size-14 shrink-0 self-center rounded-full lg:size-20" />
       <nav aria-label="Menú principal" className="flex flex-col gap-0.5">
         {modulos.map((m) => (
           <NavLink key={m.codigo} to={m.ruta} end={m.ruta === '/'} title={m.nombre}
-            className={({ isActive }) => `${ITEM} ${isActive ? 'bg-oliva font-medium text-white' : 'text-grafito hover:bg-crema'}`}>
+            className={({ isActive }) => `${ITEM} ${isActive ? 'bg-salvia font-medium text-white' : 'text-chocolate hover:bg-lino'}`}>
             <Icono nombre={iconoModulo(m.codigo)} className="size-[22px]" />
             <span className="max-lg:sr-only">{m.nombre}</span>
           </NavLink>
         ))}
       </nav>
-      <button type="button" onClick={salir} title="Cerrar sesión" className={`${ITEM} mt-auto shrink-0 text-grafito hover:bg-crema`}>
+      <button type="button" onClick={salir} title="Cerrar sesión" className={`${ITEM} mt-auto shrink-0 text-chocolate hover:bg-lino`}>
         <Icono nombre="salir" className="size-[22px]" />
         <span className="max-lg:sr-only">Cerrar sesión</span>
       </button>

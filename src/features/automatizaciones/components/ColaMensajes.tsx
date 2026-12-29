@@ -16,7 +16,7 @@ export function ColaMensajes() {
       <Estado consulta={consulta}>
         {({ mensajes }) => (
           <ListaSimple filas={mensajes} clave={(m) => m.id} vacio="Todo al día. No hay mensajes por enviar."
-            izquierda={(m) => <><span className="font-medium">{m.clienta.nombre}</span><p className="line-clamp-2 text-[13px] text-gris">{m.texto.replace('{enlace}', '(enlace)')}</p></>}
+            izquierda={(m) => <><span className="font-medium">{m.clienta.nombre}</span><p className="line-clamp-2 text-[13px] text-chocolate-suave">{m.texto.replace('{enlace}', '(enlace)')}</p></>}
             derecha={(m) => (
               <>
                 <Boton chico icono="whatsapp" disabled={enviar.ocupado} onClick={() => enviar.ejecutar(m)}>Enviar</Boton>

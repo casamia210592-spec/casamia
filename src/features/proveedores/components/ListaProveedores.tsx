@@ -26,7 +26,7 @@ export function ListaProveedores() {
               </Tarjeta>
             ))}
           </Rejilla>
-        ) : <p className="rounded-2xl bg-white p-8 text-center text-sm text-gris shadow-tarjeta">Aún no hay proveedores.</p>}
+        ) : <p className="rounded-2xl bg-white p-8 text-center text-sm text-chocolate-suave shadow-tarjeta">Aún no hay proveedores.</p>}
       </Estado>
       {editar && <FormularioProveedor inicial={editar === 'nuevo' ? undefined : editar} alCerrar={() => setEditar(null)} />}
     </>

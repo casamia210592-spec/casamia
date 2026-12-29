@@ -23,7 +23,7 @@ export type Totales = ReturnType<typeof totalesCaja>
 export function cuadre(contado: number | null, esperado: number) {
   if (contado === null) return { diferencia: null, texto: 'Escribe el efectivo contado para ver la diferencia.', tono: 'normal' as const }
   const d = contado - esperado
-  if (d === 0) return { diferencia: d, texto: 'La caja cuadra.', tono: 'oliva' as const }
+  if (d === 0) return { diferencia: d, texto: 'La caja cuadra.', tono: 'salvia' as const }
   return d > 0
     ? { diferencia: d, texto: 'Sobra dinero en caja.', tono: 'alerta' as const }
     : { diferencia: d, texto: 'Falta dinero en caja. Revisa los movimientos.', tono: 'peligro' as const }

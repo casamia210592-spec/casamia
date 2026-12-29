@@ -25,7 +25,7 @@ export type DatosClienta = Pick<TablesInsert<'clientas'>,
 
 export const ETIQUETAS: Record<EtiquetaClienta, { texto: string; tono: Tono }> = {
   nueva: { texto: 'Nueva', tono: 'info' },
-  frecuente: { texto: 'Frecuente', tono: 'oliva' },
+  frecuente: { texto: 'Frecuente', tono: 'salvia' },
   vip: { texto: 'VIP', tono: 'fuerte' },
   riesgo: { texto: 'En riesgo', tono: 'alerta' },
   perdida: { texto: 'Perdida', tono: 'peligro' },

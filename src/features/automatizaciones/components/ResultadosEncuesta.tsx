@@ -8,8 +8,8 @@ import { numero, plural } from '../../../lib/formato'
 import { useRespuestasMes } from '../hooks/useAutomatizaciones'
 
 const TRAMOS = [
-  { texto: '5', es: (n: number) => n === 5, tono: 'oliva' },
-  { texto: '4', es: (n: number) => n === 4, tono: 'oliva' },
+  { texto: '5', es: (n: number) => n === 5, tono: 'salvia' },
+  { texto: '4', es: (n: number) => n === 4, tono: 'salvia' },
   { texto: '3', es: (n: number) => n === 3, tono: 'alerta' },
   { texto: '1–2', es: (n: number) => n <= 2, tono: 'peligro' },
 ] as const
@@ -20,14 +20,14 @@ export function ResultadosEncuesta() {
     <Tarjeta titulo="Resultados de la encuesta">
       <Estado consulta={consulta}>
         {(r) => {
-          if (!r.length) return <p className="text-sm text-gris">Aún no hay respuestas este mes.</p>
+          if (!r.length) return <p className="text-sm text-chocolate-suave">Aún no hay respuestas este mes.</p>
           const alertas = r.filter((x) => x.calificacion <= 3)
           return (
             <Rejilla tipo="dos">
               <div className="flex flex-col gap-2.5">
                 <div className="flex flex-wrap items-center gap-3">
                   <span className="font-titulo text-[44px] leading-none font-light">{numero(Math.round((r.reduce((a, x) => a + x.calificacion, 0) / r.length) * 10) / 10)}</span>
-                  <span className="text-[13px] text-gris">promedio de {plural(r.length, 'respuesta', 'respuestas')} en {nombreMes(hoy())}</span>
+                  <span className="text-[13px] text-chocolate-suave">promedio de {plural(r.length, 'respuesta', 'respuestas')} en {nombreMes(hoy())}</span>
                 </div>
                 {TRAMOS.map((t) => {
                   const pct = Math.round((r.filter((x) => t.es(x.calificacion)).length / r.length) * 100)
@@ -39,13 +39,13 @@ export function ResultadosEncuesta() {
                 })}
               </div>
               <div className="flex flex-col gap-2.5">
-                <h3 className="text-[13px] font-medium text-grafito">Alertas para la administradora</h3>
+                <h3 className="text-[13px] font-medium text-chocolate">Alertas para la administradora</h3>
                 {alertas.slice(0, 5).map((a) => (
                   <Nota key={a.id} tono="peligro">
                     <span><strong className="font-medium">{a.clienta.nombre} · {a.calificacion}</strong>{a.comentario && ` · “${a.comentario}”`} · {fechaCorta(diaDe(a.respondida_en))}</span>
                   </Nota>
                 ))}
-                {!alertas.length && <Nota tono="oliva">Nadie ha calificado 3 o menos este mes.</Nota>}
+                {!alertas.length && <Nota tono="salvia">Nadie ha calificado 3 o menos este mes.</Nota>}
               </div>
             </Rejilla>
           )

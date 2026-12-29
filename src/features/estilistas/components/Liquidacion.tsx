@@ -30,7 +30,7 @@ export function Liquidacion() {
             ]}
             tarjeta={(f) => (
               <>
-                <Dato nombre={<span className="font-medium text-tinta">{f.nombre}</span>} fuerte>{dinero(f.a_pagar)}</Dato>
+                <Dato nombre={<span className="font-medium text-chocolate">{f.nombre}</span>} fuerte>{dinero(f.a_pagar)}</Dato>
                 <Dato nombre={`${f.servicios} servicios`}>{dinero(f.ingresos)}</Dato>
               </>
             )}

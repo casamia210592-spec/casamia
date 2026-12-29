@@ -9,7 +9,7 @@ import { ReglaPuntos } from '../features/puntos/components/ReglaPuntos'
 export default function Puntos() {
   return (
     <>
-      <Encabezado titulo="Puntos" detalle="Cada compra suma puntos que la clienta cambia por servicios." />
+      <Encabezado titulo="Puntos" detalle="Cada visita cuenta: suma puntos que la clienta cambia por servicios." />
       <Rejilla tipo="dos"><ReglaPuntos /><CatalogoCanje /></Rejilla>
       <Subtitulo>Niveles del año</Subtitulo>
       <NivelesPuntos />

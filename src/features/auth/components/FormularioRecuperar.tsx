@@ -26,7 +26,7 @@ export function FormularioRecuperar() {
           <Boton type="submit" disabled={ocupado}>{ocupado ? 'Enviando…' : 'Enviar enlace'}</Boton>
         </>
       )}
-      <Link to="/ingresar" className="inline-flex min-h-11 items-center self-center text-sm text-oliva-oscuro underline">Volver a ingresar</Link>
+      <Link to="/ingresar" className="inline-flex min-h-11 items-center self-center text-sm text-salvia-oscuro underline">Volver a ingresar</Link>
     </form>
   )
 }

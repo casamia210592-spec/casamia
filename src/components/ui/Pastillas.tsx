@@ -16,10 +16,10 @@ export function Pastillas<T extends string | number>({ opciones, valor, alElegir
         return (
           <button key={o.valor} type="button" aria-pressed={activa} onClick={() => alElegir(o.valor)}
             className={`inline-flex min-h-11 items-center gap-2 rounded-full border px-4 text-left text-sm transition-colors ${
-              activa ? 'border-oliva bg-oliva font-medium text-white' : 'border-oliva-borde bg-white text-grafito hover:bg-crema'
+              activa ? 'border-salvia bg-salvia font-medium text-white' : 'border-salvia-borde bg-white text-chocolate hover:bg-lino'
             }`}>
             {o.texto}
-            {o.detalle !== undefined && <span className={`text-[13px] ${activa ? 'text-white' : 'text-gris'}`}>{o.detalle}</span>}
+            {o.detalle !== undefined && <span className={`text-[13px] ${activa ? 'text-white' : 'text-chocolate-suave'}`}>{o.detalle}</span>}
           </button>
         )
       })}

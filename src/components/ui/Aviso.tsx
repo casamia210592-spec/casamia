@@ -12,7 +12,7 @@ export function Aviso({ texto }: { texto: string }) {
 
   return (
     <div ref={ref} popover="manual" role="status" aria-live="polite"
-      className="pointer-events-none fixed inset-x-0 top-auto bottom-24 mx-auto w-fit max-w-[calc(100%-2rem)] animate-entrar rounded-2xl bg-tinta px-5 py-3.5 text-sm text-white md:bottom-8 md:max-w-lg">
+      className="pointer-events-none fixed inset-x-0 top-auto bottom-24 mx-auto w-fit max-w-[calc(100%-2rem)] animate-entrar rounded-2xl bg-chocolate px-5 py-3.5 text-sm text-white md:bottom-8 md:max-w-lg">
       {texto}
     </div>
   )

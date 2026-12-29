@@ -45,7 +45,7 @@ export function HistorialVentas() {
               ]}
               tarjeta={(v) => (
                 <>
-                  <Dato nombre={<span className="font-medium text-tinta">{v.clienta?.nombre ?? 'Mostrador'}</span>} fuerte>{dinero(v.total)}</Dato>
+                  <Dato nombre={<span className="font-medium text-chocolate">{v.clienta?.nombre ?? 'Mostrador'}</span>} fuerte>{dinero(v.total)}</Dato>
                   <Dato nombre={detalle(v)}><span className="whitespace-nowrap">{fecha(v)}</span></Dato>
                 </>
               )} />

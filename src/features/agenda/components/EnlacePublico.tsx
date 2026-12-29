@@ -11,14 +11,14 @@ export function EnlacePublico({ alCerrar }: { alCerrar: () => void }) {
   const copiar = () => navigator.clipboard.writeText(enlace).then(() => avisar('Enlace copiado'), () => avisar('No pudimos copiar el enlace'))
   return (
     <Panel titulo="Link para que se agenden solas" alCerrar={alCerrar}>
-      <Nota tono="oliva">
+      <Nota tono="salvia">
         <span className="font-titulo text-xl break-all">{enlace.replace(/^https?:\/\//, '')}</span>
-        <span className="text-[13px] text-oliva-oscuro">Compártelo en Instagram, WhatsApp Business y Google.</span>
+        <span className="text-[13px] text-salvia-oscuro">Compártelo en Instagram, WhatsApp Business y Google.</span>
       </Nota>
       <Boton variante="secundario" onClick={copiar}>Copiar link</Boton>
       <Boton onClick={() => window.open('/agendar', '_blank', 'noopener')}>Abrir vista de la clienta</Boton>
       {datos && (
-        <Nota><span className="text-[13px] text-gris">
+        <Nota><span className="text-[13px] text-chocolate-suave">
           Este mes {datos.enlace} de {datos.todas} citas llegaron por el link{datos.todas > 0 && ` (${Math.round((datos.enlace / datos.todas) * 100)}%)`}.
         </span></Nota>
       )}

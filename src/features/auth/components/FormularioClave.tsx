@@ -25,7 +25,7 @@ export function FormularioClave() {
     return (
       <>
         <Nota tono="alerta">El enlace venció o ya se usó. Pide uno nuevo.</Nota>
-        <Link to="/recuperar" className="inline-flex min-h-11 items-center text-sm text-oliva-oscuro underline">Pedir otro enlace</Link>
+        <Link to="/recuperar" className="inline-flex min-h-11 items-center text-sm text-salvia-oscuro underline">Pedir otro enlace</Link>
       </>
     )
   }

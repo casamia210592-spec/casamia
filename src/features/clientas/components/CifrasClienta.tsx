@@ -11,8 +11,8 @@ export function CifrasClienta({ clienta: c }: { clienta: Clienta }) {
   return (
     <dl className="grid grid-cols-2 gap-2.5 md:grid-cols-4">
       {cifras.map(([valor, texto]) => (
-        <div key={texto} className="flex flex-col-reverse justify-end gap-0.5 rounded-[14px] bg-crema p-3.5">
-          <dt className="text-[13px] text-gris">{texto}</dt>
+        <div key={texto} className="flex flex-col-reverse justify-end gap-0.5 rounded-[14px] bg-lino p-3.5">
+          <dt className="text-[13px] text-chocolate-suave">{texto}</dt>
           <dd className="font-titulo text-xl font-light">{valor}</dd>
         </div>
       ))}

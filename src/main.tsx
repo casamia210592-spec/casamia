@@ -11,7 +11,10 @@ import App from './App'
 import { ProveedorSesion } from './features/auth/components/ProveedorSesion'
 import { ProveedorDatos } from './hooks/ProveedorDatos'
 import { hayConfiguracion } from './lib/supabase'
+import { actualizarSiHayVersionNueva } from './lib/versionNueva'
 import { SinConfigurar } from './pages/SinConfigurar'
+
+actualizarSiHayVersionNueva()
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>

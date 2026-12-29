@@ -10,7 +10,7 @@ export default function Automatizaciones() {
   const consulta = useAutomatizaciones()
   return (
     <>
-      <Encabezado titulo="Automatizaciones" detalle="Mensajes que se preparan solos para que las clientas vuelvan. Los envías por WhatsApp con un toque." />
+      <Encabezado titulo="Automatizaciones" detalle="El detalle que llega antes de que lo pidan. Se preparan solos y los envías por WhatsApp con un toque." />
       <ColaMensajes />
       <Estado consulta={consulta}>
         {(lista) => <Rejilla tipo="dos">{lista.map((a) => <TarjetaAutomatizacion key={a.id} automatizacion={a} />)}</Rejilla>}

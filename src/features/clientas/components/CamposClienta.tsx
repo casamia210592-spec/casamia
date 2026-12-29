@@ -72,7 +72,7 @@ export function CamposClienta({ inicial, ocupado, alGuardar, alCerrar }: {
         </Seccion>
       )}
       {!inicial && (
-        <Casilla marcada={acepta} alCambiar={setAcepta} className="rounded-[14px] bg-crema p-4">
+        <Casilla marcada={acepta} alCambiar={setAcepta} className="rounded-[14px] bg-lino p-4">
           <strong className="font-medium">La clienta autoriza el tratamiento de sus datos personales</strong> conforme a la Ley 1581 de 2012 y la política
           de privacidad de {negocio.nombre}, para gestionar citas y enviar recordatorios y beneficios. Obligatorio.
         </Casilla>

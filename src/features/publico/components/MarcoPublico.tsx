@@ -10,7 +10,7 @@ export function MarcoPublico({ titulo, detalle, alVolver, children }: { titulo: 
         <img src={logo} alt="" className="size-16 shrink-0 rounded-full" />
         <div className="flex flex-col">
           <span className="font-titulo text-xl font-light tracking-wide">{titulo}</span>
-          <span className="text-[13px] text-gris">{detalle}</span>
+          <span className="text-[13px] text-chocolate-suave">{detalle}</span>
         </div>
       </div>
       {children}

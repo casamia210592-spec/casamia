@@ -7,5 +7,5 @@ export default function Ingresar() {
   const { sesion } = useEstadoSesion()
   const { state } = useLocation()
   if (sesion) return <Navigate to={(state as { desde?: string } | null)?.desde ?? '/'} replace />
-  return <MarcoAcceso titulo="Bienvenida" detalle="Ingresa con tu correo para empezar el día."><FormularioIngreso /></MarcoAcceso>
+  return <MarcoAcceso titulo="Bienvenida" detalle="Aquí empieza el día de quienes estamos presentes."><FormularioIngreso /></MarcoAcceso>
 }

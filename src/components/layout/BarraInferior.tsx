@@ -19,19 +19,19 @@ export function BarraInferior() {
   return (
     <>
       <nav aria-label="Menú principal"
-        className="fixed inset-x-0 bottom-0 z-20 flex h-[76px] items-center justify-around border-t border-lino bg-white px-1.5 md:hidden">
+        className="fixed inset-x-0 bottom-0 z-20 flex h-[76px] items-center justify-around border-t border-linea bg-white px-1.5 md:hidden">
         {fijos.map((m) => (
-          <NavLink key={m.codigo} to={m.ruta} end={m.ruta === '/'} className={({ isActive }) => `${ITEM} ${isActive ? 'text-tinta' : 'text-gris'}`}>
+          <NavLink key={m.codigo} to={m.ruta} end={m.ruta === '/'} className={({ isActive }) => `${ITEM} ${isActive ? 'text-chocolate' : 'text-chocolate-suave'}`}>
             {({ isActive }) => (
               <>
-                <span className={`${DIBUJO} ${isActive ? 'bg-oliva-claro text-oliva-oscuro' : ''}`}><Icono nombre={iconoModulo(m.codigo)} /></span>
+                <span className={`${DIBUJO} ${isActive ? 'bg-salvia-claro text-salvia-oscuro' : ''}`}><Icono nombre={iconoModulo(m.codigo)} /></span>
                 {m.nombre}
               </>
             )}
           </NavLink>
         ))}
-        <button type="button" onClick={() => setAbierta(true)} aria-haspopup="dialog" className={`${ITEM} ${enResto ? 'text-tinta' : 'text-gris'}`}>
-          <span className={`${DIBUJO} ${enResto ? 'bg-oliva-claro text-oliva-oscuro' : ''}`}><Icono nombre="menu" /></span>
+        <button type="button" onClick={() => setAbierta(true)} aria-haspopup="dialog" className={`${ITEM} ${enResto ? 'text-chocolate' : 'text-chocolate-suave'}`}>
+          <span className={`${DIBUJO} ${enResto ? 'bg-salvia-claro text-salvia-oscuro' : ''}`}><Icono nombre="menu" /></span>
           Más
         </button>
       </nav>

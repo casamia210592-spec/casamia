@@ -10,8 +10,8 @@ export function CanjearPuntos({ clientaId, saldo }: { clientaId: string; saldo: 
   const { ejecutar, ocupado } = useCanjear()
   return (
     <ListaSimple filas={canjes} clave={(c) => c.id} vacio="El catálogo de canje está vacío. Créalo en el módulo Puntos."
-      izquierda={(c) => <span>{c.nombre} <span className="text-[13px] text-gris">· {numero(c.puntos)} puntos</span></span>}
-      derecha={(c) => saldo < c.puntos ? <span className="text-[13px] text-gris">Le faltan {numero(c.puntos - saldo)}</span>
+      izquierda={(c) => <span>{c.nombre} <span className="text-[13px] text-chocolate-suave">· {numero(c.puntos)} puntos</span></span>}
+      derecha={(c) => saldo < c.puntos ? <span className="text-[13px] text-chocolate-suave">Le faltan {numero(c.puntos - saldo)}</span>
         : confirmar === c.id ? (
           <>
             <Boton chico variante="suave" onClick={() => setConfirmar(null)}>No</Boton>

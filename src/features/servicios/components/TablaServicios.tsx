@@ -28,7 +28,7 @@ export function TablaServicios({ servicios, alEditar }: { servicios: Servicio[];
       ]}
       tarjeta={(s) => (
         <>
-          <Dato nombre={<span className="font-medium text-tinta">{nombre(s)}</span>} fuerte>{dinero(s.precio)}</Dato>
+          <Dato nombre={<span className="font-medium text-chocolate">{nombre(s)}</span>} fuerte>{dinero(s.precio)}</Dato>
           <Dato nombre={`${categoria(s)} · ${s.duracion_min} min`}>{puntos(s)} pts{s.dias_retoque ? ` · retoque ${s.dias_retoque} d` : ''}</Dato>
           {editar(s)}
         </>

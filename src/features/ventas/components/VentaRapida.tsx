@@ -21,11 +21,11 @@ export function VentaRapida() {
               const quedan = p.stock - (carrito[p.id] ?? 0)
               return (
                 <li key={p.id} className="flex min-w-0 flex-col gap-2.5 rounded-2xl bg-white p-3.5 shadow-tarjeta md:p-4">
-                  <span className="flex h-20 items-center justify-center rounded-xl bg-crema text-gris"><Icono nombre="frasco" className="size-7" /></span>
+                  <span className="flex h-20 items-center justify-center rounded-xl bg-lino text-chocolate-suave"><Icono nombre="frasco" className="size-7" /></span>
                   <span className="text-sm font-medium">{p.nombre}</span>
                   <div className="mt-auto flex items-center justify-between gap-1">
-                    <span className="text-[13px] text-gris">{dinero(p.precio)}<br />{quedan > 0 ? `${numero(quedan)} ${p.unidad}` : 'Agotado'}</span>
-                    <BotonIcono icono="mas" etiqueta={`Agregar ${p.nombre}`} className="bg-oliva-claro text-oliva-oscuro" disabled={quedan < 1} onClick={() => cambiar(p.id, 1)} />
+                    <span className="text-[13px] text-chocolate-suave">{dinero(p.precio)}<br />{quedan > 0 ? `${numero(quedan)} ${p.unidad}` : 'Agotado'}</span>
+                    <BotonIcono icono="mas" etiqueta={`Agregar ${p.nombre}`} className="bg-salvia-claro text-salvia-oscuro" disabled={quedan < 1} onClick={() => cambiar(p.id, 1)} />
                   </div>
                 </li>
               )
@@ -34,7 +34,7 @@ export function VentaRapida() {
           <VentaActual productos={productos} carrito={carrito} alQuitar={(id) => cambiar(id, -1)} alVaciar={() => setCarrito({})} />
         </Rejilla>
       ) : (
-        <p className="rounded-2xl bg-white p-8 text-center text-sm text-gris shadow-tarjeta">
+        <p className="rounded-2xl bg-white p-8 text-center text-sm text-chocolate-suave shadow-tarjeta">
           No hay productos para vender. Créalos en Proveedores e inventario y marca “Se vende a clientas”.
         </p>
       )}

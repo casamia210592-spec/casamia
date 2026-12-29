@@ -38,11 +38,11 @@ export function FichaClienta({ id }: { id: string }) {
           <div className="flex flex-wrap items-center gap-1.5">
             <EtiquetaClienta codigo={c.etiqueta} />
             {c.nivel && <Etiqueta>Nivel {c.nivel}</Etiqueta>}
-            {cumple && <span className="text-[13px] text-gris">Cumple el {cumple}</span>}
+            {cumple && <span className="text-[13px] text-chocolate-suave">Cumple el {cumple}</span>}
           </div>
           <div className="flex flex-wrap gap-2">
             <a href={`https://wa.me/57${c.celular}`} target="_blank" rel="noreferrer"
-              className="inline-flex min-h-11 items-center rounded-xl border border-oliva-borde px-4 text-sm font-medium text-oliva-oscuro hover:bg-oliva-claro">WhatsApp</a>
+              className="inline-flex min-h-11 items-center rounded-xl border border-salvia-borde px-4 text-sm font-medium text-salvia-oscuro hover:bg-salvia-claro">WhatsApp</a>
             {!esEstilista && puede('agenda') && <Boton chico onClick={() => abrir({ tipo: 'nuevaCita', clientaId: c.id })}>Agendar</Boton>}
             {!esEstilista && puede('clientas') && <Boton chico variante="suave" onClick={() => abrir({ tipo: 'formClienta', id: c.id })}>Editar</Boton>}
           </div>

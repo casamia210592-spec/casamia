@@ -7,8 +7,8 @@ export function DetallesClienta({ clienta: c }: { clienta: DetalleCita['clienta'
   const gustos: [NombreIcono, string | null][] = [['cafe', c.cafe], ['musica', c.musica], ['corazon', c.hobbies]]
   const conDatos = gustos.filter(([, t]) => t)
   return (
-    <Nota tono="oliva">
-      <h3 className="text-[12.5px] font-medium tracking-wider text-oliva-oscuro uppercase">Para atenderla con detalle</h3>
+    <Nota tono="salvia">
+      <h3 className="text-[12.5px] font-medium tracking-wider text-salvia-oscuro uppercase">Para atenderla con detalle</h3>
       {conDatos.map(([icono, texto]) => (
         <p key={icono} className="flex gap-3"><Icono nombre={icono} className="mt-0.5 size-[18px]" />{texto}</p>
       ))}
@@ -16,7 +16,7 @@ export function DetallesClienta({ clienta: c }: { clienta: DetalleCita['clienta'
       {tieneAlergia(c.alergias) && (
         <p className="flex gap-3 font-medium text-peligro"><Icono nombre="alerta" className="mt-0.5 size-[18px]" />{c.alergias}</p>
       )}
-      {c.ultima_nota && <p className="text-[13px] text-gris">Última vez: {c.ultima_nota}</p>}
+      {c.ultima_nota && <p className="text-[13px] text-chocolate-suave">Última vez: {c.ultima_nota}</p>}
     </Nota>
   )
 }

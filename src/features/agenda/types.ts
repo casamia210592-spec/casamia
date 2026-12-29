@@ -31,15 +31,15 @@ export type NuevaCitaDatos = { clienta: string; servicio: string; estilista: str
 export type AtencionDatos = { cita: string; servicios: string[]; estilista: string; metodo: string; nota: string; codigoBono: string }
 
 export const ESTADOS: Record<EstadoCita, { texto: string; tono: Tono; fondo: string }> = {
-  confirmada: { texto: 'Confirmada', tono: 'oliva', fondo: 'bg-oliva-claro' },
+  confirmada: { texto: 'Confirmada', tono: 'salvia', fondo: 'bg-salvia-claro' },
   en_atencion: { texto: 'En atención', tono: 'alerta', fondo: 'bg-alerta-claro' },
   atendida: { texto: 'Atendida', tono: 'exito', fondo: 'bg-exito-claro' },
   no_asistio: { texto: 'No asistió', tono: 'peligro', fondo: 'bg-peligro-claro opacity-75' },
-  cancelada: { texto: 'Cancelada', tono: 'peligro', fondo: 'bg-lino opacity-75' },
+  cancelada: { texto: 'Cancelada', tono: 'peligro', fondo: 'bg-linea opacity-75' },
 }
 export const RECORDATORIO: Record<EstadoMensaje, { texto: string; color: string }> = {
   leido: { texto: 'Leído', color: 'text-exito' },
-  enviado: { texto: 'Enviado', color: 'text-oliva-oscuro' },
-  programado: { texto: 'Por enviar', color: 'text-gris' },
+  enviado: { texto: 'Enviado', color: 'text-salvia-oscuro' },
+  programado: { texto: 'Por enviar', color: 'text-chocolate-suave' },
   fallido: { texto: 'No se envió', color: 'text-peligro' },
 }

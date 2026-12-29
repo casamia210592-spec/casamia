@@ -4,32 +4,39 @@
   --font-sans: "Poppins", ui-sans-serif, system-ui, sans-serif;
   --font-titulo: "Josefin Sans", "Poppins", ui-sans-serif, sans-serif;
 
-  --color-crema: #f6f4ee;
-  --color-lino: #eceae2;
-  --color-borde: #d9d7ce;
-  --color-tinta: #2f2f2c;
-  --color-grafito: #4a4843;
-  --color-gris: #6f6c63;
+  /* Paleta de marca (brandbook) */
+  --color-salvia: #7d8159; /* primario: botones, encabezados, acentos */
+  --color-lino: #e9e5e0; /* fondo base */
+  --color-chocolate: #66442e; /* texto y hover del salvia */
+  --color-dorado: #ae8c56; /* íconos, líneas y detalles */
+  --color-caramelo: #a17751; /* acento cálido */
+  --color-nude: #d5afa1; /* apoyo suave */
 
-  --color-oliva: #787f55;
-  --color-oliva-oscuro: #5e6442;
-  --color-oliva-medio: #c6cab0;
-  --color-oliva-borde: #d6d8c6;
-  --color-oliva-claro: #e4e6d9;
-  --color-oliva-apagado: #cbcdbe;
+  /* Tonos derivados de la paleta */
+  --color-chocolate-suave: #7a5c47; /* texto secundario */
+  --color-linea: rgb(102 68 46 / 0.12);
+  --color-borde: rgb(102 68 46 / 0.24);
+  --color-salvia-oscuro: #565a3c;
+  --color-salvia-medio: #bec1a6;
+  --color-salvia-borde: #cfd1bd;
+  --color-salvia-claro: #e6e7db;
+  --color-salvia-apagado: #bfc0ac;
+  --color-dorado-oscuro: #75592c;
+  --color-dorado-claro: #f3ead9;
 
-  --color-exito: #3f5934;
-  --color-exito-claro: #dfe8d8;
-  --color-alerta: #7a5f1f;
-  --color-alerta-claro: #f4ebd3;
-  --color-peligro: #8e3d33;
-  --color-peligro-medio: #b5574b;
-  --color-peligro-claro: #f3e0dc;
-  --color-info: #355560;
-  --color-info-claro: #e6eef0;
+  /* Estados */
+  --color-exito: #46532d;
+  --color-exito-claro: #dde2cd;
+  --color-alerta: #75592c;
+  --color-alerta-claro: #f3e7d0;
+  --color-peligro: #8a3b2c;
+  --color-peligro-medio: #a94f3d;
+  --color-peligro-claro: #f3e2dc;
+  --color-info: #7a5433;
+  --color-info-claro: #efe3d8;
 
-  --shadow-tarjeta: 0 1px 2px rgb(47 47 44 / 0.04), 0 6px 20px rgb(47 47 44 / 0.04);
-  --shadow-panel: -12px 0 40px rgb(47 47 44 / 0.14);
+  --shadow-tarjeta: 0 1px 2px rgb(102 68 46 / 0.05), 0 6px 20px rgb(102 68 46 / 0.05);
+  --shadow-panel: -12px 0 40px rgb(102 68 46 / 0.18);
 
   --animate-entrar: entrar 0.2s ease-out;
   @keyframes entrar {
@@ -40,13 +47,13 @@
 
 @layer base {
   body {
-    @apply bg-crema font-sans font-light text-tinta antialiased;
+    @apply bg-lino font-sans font-light text-chocolate antialiased;
   }
   button:not(:disabled), label:has(input[type="checkbox"]) {
     cursor: pointer;
   }
   :focus-visible {
-    @apply outline-2 outline-offset-2 outline-oliva;
+    @apply outline-2 outline-offset-2 outline-salvia;
   }
   @media (prefers-reduced-motion: reduce) {
     *, ::before, ::after {

@@ -9,7 +9,7 @@ export function UltimosCierres() {
   return (
     <Tarjeta titulo="Últimos cierres">
       <ListaSimple filas={datos} clave={(c) => c.id} vacio="Aún no hay cierres."
-        izquierda={(c) => <>{fechaCorta(diaDe(c.cerrada_en!))}<br /><span className="text-[13px] text-gris">{c.cerrada_por}</span></>}
+        izquierda={(c) => <>{fechaCorta(diaDe(c.cerrada_en!))}<br /><span className="text-[13px] text-chocolate-suave">{c.cerrada_por}</span></>}
         derecha={(c) => <span className={`text-right ${c.diferencia ? 'text-peligro' : ''}`}>{dinero(c.contado ?? 0)}<br /><span className="text-[13px]">{c.diferencia ? `diferencia ${dinero(c.diferencia)}` : 'cuadró'}</span></span>} />
     </Tarjeta>
   )

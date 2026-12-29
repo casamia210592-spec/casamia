@@ -16,9 +16,9 @@ export function GraficoIngresos({ periodo }: { periodo: Periodo }) {
         {(tramos) => (
           <ul className="flex h-56 items-end gap-2 md:gap-4">
             {tramos.map((t) => (
-              <li key={t.etiqueta} title={`${t.etiqueta}: ${dinero(t.total)}`} className="flex h-full min-w-0 flex-1 flex-col items-center justify-end gap-1.5 text-center text-[11px] text-gris md:text-[13px]">
+              <li key={t.etiqueta} title={`${t.etiqueta}: ${dinero(t.total)}`} className="flex h-full min-w-0 flex-1 flex-col items-center justify-end gap-1.5 text-center text-[11px] text-chocolate-suave md:text-[13px]">
                 <span className="whitespace-nowrap">{corto(t.total)}</span>
-                <span className="w-full max-w-14 rounded-t-lg bg-oliva" style={{ height: `${Math.max(1, (t.total / maximo) * 74)}%` }} />
+                <span className="w-full max-w-14 rounded-t-lg bg-salvia" style={{ height: `${Math.max(1, (t.total / maximo) * 74)}%` }} />
                 <span className="h-8 leading-4">{t.etiqueta}</span>
               </li>
             ))}

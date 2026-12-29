@@ -19,7 +19,7 @@ export function ReglaPuntos() {
         <Contador etiqueta="puntos" valor={negocio.puntos_por_mil} minimo={1} maximo={20} disabled={!esAdmin || ocupado} alCambiar={ejecutar} />
         <span>{negocio.puntos_por_mil === 1 ? 'punto' : 'puntos'}</span>
       </div>
-      <Nota tono="oliva">
+      <Nota tono="salvia">
         <span>
           {ejemplo && <>Ejemplo: {ejemplo.nombre.toLowerCase()} de {dinero(ejemplo.precio)} suma <strong className="font-medium">{plural(Math.floor(puntosDeServicio(ejemplo, negocio.puntos_por_mil)), 'punto', 'puntos')}</strong>. </>}
           Los puntos vencen a los {plural(negocio.meses_vencen_puntos, 'mes', 'meses')}.

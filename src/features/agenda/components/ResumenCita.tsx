@@ -16,12 +16,12 @@ export function ResumenCita({ cita }: { cita: DetalleCita }) {
   return (
     <Rejilla tipo="dos">
       <Nota className="gap-0.5!">
-        <span className="text-[13px] text-gris">Cita{cita.origen === 'link' && ' · agendada por el link'}</span>
+        <span className="text-[13px] text-chocolate-suave">Cita{cita.origen === 'link' && ' · agendada por el link'}</span>
         <span className="font-medium">{mayuscula(fechaRelativa(diaDe(cita.inicio)))} · {horaDe(cita.inicio)}</span>
-        <span className="text-[13px] text-gris">{cita.servicio.nombre} · {cita.servicio.duracion_min} min · con {primerNombre(cita.estilista.nombre)}</span>
+        <span className="text-[13px] text-chocolate-suave">{cita.servicio.nombre} · {cita.servicio.duracion_min} min · con {primerNombre(cita.estilista.nombre)}</span>
       </Nota>
       <Nota className="gap-1!">
-        <span className="text-[13px] text-gris">Recordatorio · {celular(cita.clienta.celular)}</span>
+        <span className="text-[13px] text-chocolate-suave">Recordatorio · {celular(cita.clienta.celular)}</span>
         <EstadoRecordatorio cita={cita} />
         {recordatorio && sePuedeRegistrar(cita) && !esEstilista && (
           <Boton variante="secundario" chico icono="whatsapp" disabled={enviar.ocupado} onClick={() => enviar.ejecutar(recordatorio)}>

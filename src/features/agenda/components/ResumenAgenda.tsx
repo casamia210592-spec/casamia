@@ -25,15 +25,15 @@ export function ResumenAgenda() {
     <Rejilla tipo="dos">
       <Tarjeta titulo="Bloqueos programados">
         <ListaSimple filas={bloqueos} clave={(b) => b.id} vacio="No hay bloqueos próximos."
-          izquierda={(b) => <span><strong className="font-medium">{primerNombre(b.estilista.nombre)}</strong> · {b.tipo}<br /><span className="text-[13px] text-gris">{cuando(b)}</span></span>}
+          izquierda={(b) => <span><strong className="font-medium">{primerNombre(b.estilista.nombre)}</strong> · {b.tipo}<br /><span className="text-[13px] text-chocolate-suave">{cuando(b)}</span></span>}
           derecha={(b) => !esEstilista && <BotonIcono icono="borrar" etiqueta={`Quitar bloqueo de ${primerNombre(b.estilista.nombre)}`} disabled={borrar.ocupado} onClick={() => borrar.ejecutar(b.id)} />} />
       </Tarjeta>
       <Tarjeta titulo="Recordatorios por WhatsApp">
-        <p className="text-sm text-gris">Se preparan solos antes de cada cita. Abre la cita y envíalos con un toque.</p>
+        <p className="text-sm text-chocolate-suave">Se preparan solos antes de cada cita. Abre la cita y envíalos con un toque.</p>
         <dl className="grid grid-cols-2 gap-4 sm:grid-cols-4">
           {cifras.map(([n, texto]) => (
             <div key={texto} className="flex flex-col-reverse justify-end">
-              <dt className="text-[13px] text-gris">{texto}</dt>
+              <dt className="text-[13px] text-chocolate-suave">{texto}</dt>
               <dd className={`font-titulo text-[28px] font-light ${texto.startsWith('no') && n ? 'text-peligro' : ''}`}>{n ?? '—'}</dd>
             </div>
           ))}
